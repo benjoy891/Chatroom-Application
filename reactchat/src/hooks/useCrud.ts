@@ -1,6 +1,6 @@
 import useAxiosWithInterceptor from "../helpers/jwtinterceptor";
-import { BASE_URL } from "../config"
-import { useEffect, useState } from 'react'
+import { BASE_URL } from "../config";
+import { useState } from 'react';
 
 interface IuseCrud<T> {
     dataCRUD: T[];

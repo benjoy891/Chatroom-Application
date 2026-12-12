@@ -1,4 +1,3 @@
-import axios from "axios";
 import { useState } from "react";
 import { useAuthServiceContext } from "../context/AuthContext";
 import useAxiosWithInterceptor from "../helpers/jwtinterceptor";

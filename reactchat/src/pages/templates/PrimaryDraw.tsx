@@ -4,6 +4,7 @@ import { useTheme } from "@mui/material/styles";
 import DrawerToggle from "../../components/PrimaryDraw/DrawToggle";
 import MuiDrawer from "@mui/material/Drawer";
 import React from "react";
+import type { CSSObject } from "@mui/material/styles";
 
 type Props = {
   children: ReactNode;
@@ -20,7 +21,7 @@ const PrimaryDraw: React.FC<Props> = ({ children }) => {
   const below600 = useMediaQuery("(max-width:599px)");
   const [open, setOpen] = useState(!below600);
 
-  const openedMixin = () => ({
+  const openedMixin = (): CSSObject => ({
     transition: theme.transitions.create("width", {
       easing: theme.transitions.easing.sharp,
       duration: theme.transitions.duration.enteringScreen,
@@ -28,7 +29,7 @@ const PrimaryDraw: React.FC<Props> = ({ children }) => {
     overflowX: "hidden",
   });
 
-  const closedMixin = () => ({
+  const closedMixin = (): CSSObject => ({
     transition: theme.transitions.create("width", {
       easing: theme.transitions.easing.sharp,
       duration: theme.transitions.duration.enteringScreen,

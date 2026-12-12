@@ -1,6 +1,7 @@
 venv/
 .vscode/
 staticfiles/
+reactchat/dist/
 db.sqlite3
 .env
 .DS_Store
